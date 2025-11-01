@@ -1,0 +1,75 @@
+/* Page layout */
+.employee-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+  font-family: "Poppins", sans-serif;
+  padding: 2rem;
+}
+
+/* Page title */
+.employee-title {
+  text-align: center;
+  color: #1976d2;
+  font-weight: 600;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* Card grid */
+.employee-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Employee card */
+.employee-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  text-decoration: none;
+  color: #333;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.employee-card:hover {
+  transform: translateY(-5px);
+  border-color: #1976d2;
+  box-shadow: 0 8px 20px rgba(25, 118, 210, 0.3);
+}
+
+/* Headings */
+.employee-card h2 {
+  font-size: 1.4rem;
+  color: #1565c0;
+  margin-bottom: 0.5rem;
+}
+
+/* Details */
+.employee-card p {
+  font-size: 0.95rem;
+  margin: 0.3rem 0;
+  color: #444;
+}
+
+.employee-card span {
+  font-weight: 600;
+  color: #1976d2;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .employee-container {
+    padding: 1rem;
+  }
+
+  .employee-card {
+    padding: 1.2rem;
+  }
+
+  .employee-title {
+    font-size: 1.6rem;
+  }
+}
